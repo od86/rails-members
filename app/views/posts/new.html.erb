@@ -1,0 +1,16 @@
+<h1>Create Post</h1>
+<%= form_with model: @post do |form| %>
+  <div class="field">
+    <div><%= form.label :title, "Title:" %></div>
+    <div><%= form.text_field :title %></div>
+  </div>
+
+  <div class="field">
+    <div><%= form.label :body, "Body:" %></div>
+    <div><%= form.textarea :body, size: "10x10" %></div>
+  </div>
+
+  <div>
+    <%= form.submit "Create"  %>
+  </div>
+<% end %>
