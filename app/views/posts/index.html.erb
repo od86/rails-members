@@ -1,0 +1,8 @@
+<h1>All posts</h1>
+<% @posts.each do |post| %>
+  <div>
+    <div>Title: <%= post.title %></div>
+    <div>Body: <%= post.body %> </div>
+  </div>
+  <br>
+<% end %>
