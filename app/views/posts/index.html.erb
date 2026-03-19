@@ -2,7 +2,14 @@
 <% @posts.each do |post| %>
   <div>
     <div>Title: <%= post.title %></div>
+
     <div>Body: <%= post.body %> </div>
+
+    <div>Author: 
+      <% if user_signed_in? %>
+        <%= User.find(post.user_id).name %>
+      <% end %>
+    </div>
   </div>
   <br>
 <% end %>
