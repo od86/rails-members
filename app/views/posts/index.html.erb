@@ -13,3 +13,7 @@
   </div>
   <br>
 <% end %>
+
+<% if user_signed_in? %>
+  <div><%= link_to "Create Post", new_post_path %></div>
+<% end %>
